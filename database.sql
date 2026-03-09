@@ -1,0 +1,9 @@
+
+CREATE DATABASE zeepay;
+USE zeepay;
+CREATE TABLE users (
+id INT AUTO_INCREMENT PRIMARY KEY,
+phone VARCHAR(20),
+balance DECIMAL(18,8) DEFAULT 0,
+hold_balance DECIMAL(18,8) DEFAULT 0
+);
